@@ -3,8 +3,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Título de la aplicación en la web
-st.set_page_config(page_title="Chihiro's Statistic", layout="centered")
-st.title("📊 Chihiro's Statistic")
+st.set_page_config(page_title="Chihiro's Stadistic", layout="centered")
+st.title("📊 Chihiro's Stadistic")
 
 def resolver_y_graficar_regresion():
     st.markdown("### Calculadora de Regresión Lineal + Gráfica")
